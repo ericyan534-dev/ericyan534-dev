@@ -1,0 +1,79 @@
+name: Profile cards
+
+# Renders the stats, top-languages and streak cards as SVG files committed to this
+# repository, so the profile never depends on a hosted image service.
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&border_radius=14&bg_color=F1EFE8&title_color=B22D22&text_color=17181A&icon_color=B22D22&border_color=DAD7CC
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&border_radius=14&bg_color=17181A&title_color=E0594B&text_color=F1EFE8&icon_color=E0594B&border_color=3A3B3E
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&card_width=495&border_radius=14&bg_color=F1EFE8&title_color=B22D22&text_color=17181A&border_color=DAD7CC
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&card_width=495&border_radius=14&bg_color=17181A&title_color=E0594B&text_color=F1EFE8&border_color=3A3B3E
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Streak card (light)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&border_radius=14&background=F1EFE8&border=DAD7CC&stroke=DAD7CC&ring=B22D22&fire=B22D22&currStreakNum=17181A&sideNums=17181A&currStreakLabel=B22D22&sideLabels=6B6A63&dates=6B6A63&card_width=495&card_height=195
+          path: profile/streak-light.svg
+
+      - name: Streak card (dark)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&border_radius=14&background=17181A&border=3A3B3E&stroke=3A3B3E&ring=E0594B&fire=E0594B&currStreakNum=F1EFE8&sideNums=F1EFE8&currStreakLabel=E0594B&sideLabels=A5A39A&dates=A5A39A&card_width=495&card_height=195
+          path: profile/streak-dark.svg
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "chore: refresh profile cards" || exit 0
+          git pull --rebase origin main
+          git push
