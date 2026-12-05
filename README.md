@@ -7,12 +7,13 @@
 
 # Liqian (Eric) Yan
 
-I am a student researcher and builder working across natural language processing,
-computational economics, and human-centered AI.
+I'm a student at Shanghai Starriver Bilingual School, class of 2028. I work on two questions: how a
+language model should read a Chinese character, and what AI adoption does to the jobs firms
+advertise. The rest of my time goes into apps, most of them started at a hackathon and kept going
+afterwards.
 
-My research examines how intelligent systems represent language and how they reshape labor
-markets. Through **LinkScape**, I also build technical and educational projects intended to
-make AI more useful outside the laboratory.
+Both papers are published in full at **[liqianyan.com](https://liqianyan.com)**, and all four apps
+below open in a browser.
 
 <p align="center">
 <picture>
@@ -21,47 +22,39 @@ make AI more useful outside the laboratory.
 </picture>
 </p>
 
-## Selected Work
+## Papers
 
-**[CNM-BERT](https://github.com/ericyan534-dev/cnm-bert)** — A structural Chinese language
-model that represents characters through their internal ideographic composition, injecting
-discrete sub-character structure into BERT at the embedding interface. On out-of-vocabulary
-characters it improves structural probing accuracy by +9.8 points over the strongest
-baseline, while matching or exceeding comparable Chinese PLMs on CLUE.
-*Co-first author (equal contribution); manuscript submitted to ACL Rolling Review 2027.*
+**[CNM-BERT](https://github.com/ericyan534-dev/cnm-bert)** reads a Chinese character by its parts.
+A character like 辯 is built from seven smaller components, and a standard tokenizer throws that
+away and keeps one number. CNM-BERT gives BERT the parse tree alongside the token. I'm co-first
+author; the paper is under review at ACL Rolling Review.
+[Read the paper](https://liqianyan.com/cnm-bert/)
 
-**[AIFE Engine](https://github.com/ericyan534-dev/aife-engine)** — An NLP and econometric
-research pipeline studying firm-level AI adoption and labor demand from online job
-postings. A knowledge-distillation pipeline turns unstructured hiring text into a
-firm–year panel of AI intensity and task composition, which then feeds causal and
-forecasting analysis. The repository holds the measurement stage: corpus extraction,
-entity resolution, teacher scoring, and index construction.
-*Co-authored with Yintong Chen and Zichun Qiu; Regeneron ISEF 2026.*
+**[AIFE Engine](https://github.com/ericyan534-dev/aife-engine)** reads a hundred million job
+adverts. It scores how AI-intensive each firm's hiring is, year by year, then asks what happens to
+routine work after a firm adopts. Written with Yintong Chen and Zichun Qiu; a Regeneron ISEF 2026
+finalist.
+[Read the paper](https://liqianyan.com/aife-engine/)
 
-**[PoliScope](https://github.com/ericyan534-dev/poliscope)** — A source-grounded legislative
-intelligence platform. A LangGraph RAG orchestrator traces bill evolution, sponsorship,
-lobbying disclosures, and campaign finance across the Congress.gov, GovInfo, Senate LDA, and
-OpenFEC APIs, grounding every answer in a primary government source. HackHarvard 2025.
+## Apps
 
-**[AI Digest](https://github.com/ericyan534-dev/ai-digest)** — A self-hosted research and
-industry intelligence system: retrieval, clustering, personalization, evaluation, and
-multi-channel delivery. Runs on a daily schedule against live academic, industry, and
-community sources.
+**[Echo](https://github.com/ericyan534-dev/echo)** notices when a word won't come and shows it on a
+card. Built at HackMIT 2026 for people with aphasia.
+[echo.liqianyan.com](https://echo.liqianyan.com)
 
-**[Resonaite](https://github.com/ericyan534-dev/resonaite)** — An experimental adaptive-audio
-platform combining AI-generated music, real-time digital signal processing, and closed-loop
-EEG feedback. HackMIT China 2026.
+**[Resonaite](https://github.com/ericyan534-dev/resonaite)** is a music app whose engine pulses the
+music, steered by a brain signal from a headset if you have one. Built at HackMIT China 2026 with
+LinkScape.
+[resonaite.liqianyan.com](https://resonaite.liqianyan.com)
 
-**[Echo](https://github.com/ericyan534-dev/echo)** — A real-time aphasia word-finding co-pilot that 
-features dual-channel stall detection (verbatim transcript + raw acoustic), speculative prefetch 
-and provider-failover word prediction. HackMIT 2026.
+**[PoliScope](https://github.com/ericyan534-dev/poliscope)** follows a federal bill from
+introduction to law: what changed at each stop, who lobbied on it, and where the sponsors' money
+came from, with the public record behind every sentence. Built in Boston at HackHarvard 2025.
+[poliscope.liqianyan.com](https://poliscope.liqianyan.com)
 
-
-
-## Current Focus
-
-Natural Language Processing · Econometrics · Causal Inference · RAG Systems ·
-Full-Stack Machine Learning
+**[AI Digest](https://github.com/ericyan534-dev/ai-digest)** is my own daily briefing on AI research
+and industry, one numbered edition a day since June 2026.
+[digest.liqianyan.com](https://digest.liqianyan.com)
 
 ## Stack
 
