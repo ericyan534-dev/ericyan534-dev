@@ -77,11 +77,11 @@ Full-Stack Machine Learning
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
-  <img src="profile/stats-light.svg" alt="GitHub stats card: stars, commits, pull requests, issues and repositories contributed to." width="430" height="169">
+  <img src="profile/stats-light.svg" alt="GitHub stats card: stars, commits, pull requests, issues and repositories contributed to." width="420" height="165">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/streak-dark.svg">
-  <img src="profile/streak-light.svg" alt="GitHub contribution streak card: total contributions, current streak and longest streak." width="430" height="169">
+  <img src="profile/streak-light.svg" alt="GitHub contribution streak card: total contributions, current streak and longest streak." width="420" height="165">
 </picture>
 </p>
 
