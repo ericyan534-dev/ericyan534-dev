@@ -72,40 +72,6 @@ Full-Stack Machine Learning
 </picture>
 </p>
 
-## Activity
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
-  <img src="profile/stats-light.svg" alt="GitHub stats card: stars, commits, pull requests, issues and repositories contributed to." width="420" height="165">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/streak-dark.svg">
-  <img src="profile/streak-light.svg" alt="GitHub contribution streak card: total contributions, current streak and longest streak." width="420" height="165">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg">
-  <img src="profile/top-langs-light.svg" alt="Most used languages across public repositories." width="880" height="147">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-3d-dark.svg">
-  <img src="profile-3d-contrib/profile-3d-light.svg" alt="Isometric 3D view of the past year of GitHub contributions, with a radar of activity types and a language ring." width="880" height="584">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ericyan534-dev/ericyan534-dev/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/ericyan534-dev/ericyan534-dev/output/snake.svg" alt="A snake eating its way across the contribution calendar." width="880" height="192">
-</picture>
-</p>
-
 ## Elsewhere
 
 - **Email** — [eric@linkscape.app](mailto:eric@linkscape.app)
